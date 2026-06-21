@@ -40,8 +40,11 @@ export async function POST(request: Request) {
       });
     }
 
+    const senderEmail = process.env.SMTP_USER || email;
+
     const mailOptions = {
-      from: `"${name}" <${email}>`,
+      from: `"${name}" <${senderEmail}>`,
+      replyTo: email,
       to: "minhaj.freelancerr@gmail.com",
       subject: `New Project Request from ${name} (${company || "No Company"})`,
       text: `

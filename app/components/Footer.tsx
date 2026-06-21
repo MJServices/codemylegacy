@@ -2,6 +2,12 @@
 
 import { motion } from "framer-motion";
 
+const links = [
+  { logo: "GITHUB", url: "https://github.com/MJServices" },
+  { logo: "INSTAGRAM", url: "https://www.instagram.com/minhaj.devv/" },
+  { logo: "LINKEDIN", url: "https://www.linkedin.com/in/m-minhaj/" },
+];
+
 const container = {
   hidden: {},
   visible: { transition: { staggerChildren: 0.08 } },
@@ -9,12 +15,19 @@ const container = {
 
 const fadeUp = {
   hidden: { opacity: 0, y: 15 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.16, 1, 0.3, 1] as const } },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.6, ease: [0.16, 1, 0.3, 1] as const },
+  },
 };
 
 const fadeIn = {
   hidden: { opacity: 0 },
-  visible: { opacity: 1, transition: { duration: 0.7, ease: "easeOut" as const } },
+  visible: {
+    opacity: 1,
+    transition: { duration: 0.7, ease: "easeOut" as const },
+  },
 };
 
 export default function Footer() {
@@ -31,7 +44,10 @@ export default function Footer() {
           viewport={{ once: true, margin: "-60px" }}
         >
           {/* Brand Info */}
-          <motion.div variants={fadeUp} className="flex flex-col gap-4 md:col-span-2">
+          <motion.div
+            variants={fadeUp}
+            className="flex flex-col gap-4 md:col-span-2"
+          >
             <div className="flex items-center gap-3 group">
               <img
                 src="/assets/images/logo.png"
@@ -40,18 +56,20 @@ export default function Footer() {
               />
             </div>
             <p className="font-sans text-xs text-zinc-500 max-w-sm leading-relaxed mt-2">
-              We design and develop web and mobile applications that help businesses grow. From your first idea to a fully shipped product — we build it end to end.
+              We design and develop web and mobile applications that help
+              businesses grow. From your first idea to a fully shipped product —
+              we build it end to end.
             </p>
-            
+
             {/* Social Icons */}
             <div className="flex items-center gap-3 mt-3">
-              {["GH", "X", "LN"].map((soc) => (
+              {links.map((obj) => (
                 <a
-                  key={soc}
-                  href="#"
-                  className="w-8.5 h-8.5 rounded-lg bg-white border-2 border-black flex items-center justify-center text-black hover:bg-brand-orange hover:text-white hover:border-brand-orange hover:scale-105 active:scale-95 transition-all duration-300 font-mono text-[10px] font-black shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]"
+                  key={obj.logo}
+                  href={obj.url}
+                  className="w-16 h-8.5 rounded-lg bg-white border-2 border-black flex items-center justify-center text-black hover:bg-brand-orange hover:text-white hover:border-brand-orange hover:scale-105 active:scale-95 transition-all duration-300 font-mono text-[10px] font-black shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]"
                 >
-                  {soc}
+                  {obj.logo}
                 </a>
               ))}
             </div>
@@ -64,9 +82,24 @@ export default function Footer() {
               <span>// PAGES</span>
             </h4>
             <div className="flex flex-col gap-3 text-xs font-medium">
-              <a href="/#services" className="hover:text-brand-orange hover:translate-x-0.5 transition-all text-zinc-500">Services</a>
-              <a href="/portfolio" className="hover:text-brand-orange hover:translate-x-0.5 transition-all text-zinc-500">Portfolio</a>
-              <a href="/#contact" className="hover:text-brand-orange hover:translate-x-0.5 transition-all text-zinc-500">Contact Us</a>
+              <a
+                href="/#services"
+                className="hover:text-brand-orange hover:translate-x-0.5 transition-all text-zinc-500"
+              >
+                Services
+              </a>
+              <a
+                href="/portfolio"
+                className="hover:text-brand-orange hover:translate-x-0.5 transition-all text-zinc-500"
+              >
+                Portfolio
+              </a>
+              <a
+                href="/#contact"
+                className="hover:text-brand-orange hover:translate-x-0.5 transition-all text-zinc-500"
+              >
+                Contact Us
+              </a>
             </div>
           </motion.div>
 
@@ -83,7 +116,7 @@ export default function Footer() {
               </div>
               <div className="border-t border-black/10 pt-2 mt-1 flex flex-col gap-1.5">
                 <div className="text-black font-bold">+1 (269) 207-8632</div>
-                <div className="text-zinc-400">hello@codemylegacy.com</div>
+                <div className="text-zinc-400">contact@codemylegacy.com</div>
               </div>
             </div>
           </motion.div>
@@ -97,7 +130,10 @@ export default function Footer() {
           viewport={{ once: true, margin: "-40px" }}
           className="flex flex-col sm:flex-row items-center justify-between pt-8 border-t-2 border-black/10 text-[10px] font-mono text-zinc-400 gap-4"
         >
-          <span className="tracking-wide">&copy; {new Date().getFullYear()} CODE MY LEGACY. All rights reserved.</span>
+          <span className="tracking-wide">
+            &copy; {new Date().getFullYear()} CODE MY LEGACY. All rights
+            reserved.
+          </span>
           <span className="flex items-center gap-2">
             Built with
             <span className="w-1.5 h-1.5 rounded-full bg-brand-orange" />
