@@ -323,7 +323,7 @@ export default function FlowArtDefaultDemo() {
               </a>
               <div className="flex flex-col font-mono text-[9px] text-slate-500 uppercase tracking-widest leading-normal text-left">
                 <span>// PRIVATE BETA PHASE</span>
-                <span>// CONNECTED WITH US: +1 (269) 207-8632</span>
+                <span>// CONNECTED WITH US: +1 (901) 401-0638</span>
               </div>
             </div>
           </div>
@@ -641,7 +641,7 @@ export default function FlowArtDefaultDemo() {
               </a>
               <div className="flex flex-col font-mono text-[9px] text-slate-400 uppercase tracking-widest leading-normal text-left">
                 <span>// PRIVATE BETA PHASE</span>
-                <span>// CONTACT US: +1 (269) 207-8632</span>
+                <span>// CONTACT US: +1 (901) 401-0638</span>
               </div>
             </div>
           </div>
@@ -875,7 +875,7 @@ export default function FlowArtDefaultDemo() {
               </a>
               <div className="flex flex-col font-mono text-[9px] text-slate-400 uppercase tracking-widest leading-normal text-left">
                 <span>// PRIVATE DISTRIBUTION ONLY</span>
-                <span>// ASSISTED SETUP: +1 (269) 207-8632</span>
+                <span>// ASSISTED SETUP: +1 (901) 401-0638</span>
               </div>
             </div>
           </div>
@@ -1144,7 +1144,7 @@ export default function FlowArtDefaultDemo() {
                 <span>
                   WhatsApp:{" "}
                   <span className="text-white font-bold">
-                    +1 (269) 207-8632
+                    +1 (901) 401-0638
                   </span>
                 </span>
                 <span>

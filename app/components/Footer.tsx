@@ -116,7 +116,7 @@ export default function Footer() {
               </div>
               <div className="border-t border-black/10 pt-2 mt-1 flex flex-col gap-1.5">
                 <div className="text-black font-bold">+92 3122195458</div>
-                <div className="text-black font-bold">+1 (269) 207-8632</div>
+                <div className="text-black font-bold">+1 (901) 401-0638</div>
                 <div className="text-zinc-400">contact@codemylegacy.com</div>
               </div>
             </div>
